@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CONTACT - MOTION AUTO GARAGE</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Optional: add a Google Maps API key in the map container data attribute to enable Google Maps -->
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <h1>MOTION AUTO GARAGE</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <h2>Contact Us</h2>
+      <div class="contact-container">
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div class="info-card">
+            <h3>📧 Email</h3>
+            <p>
+              <a href="mailto:info@motionautogarage.gmail.com"
+                >info@motionautogarage.gmail.com</a
+              >
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>📱 Phone</h3>
+            <p><a href="tel:+254794242986">0794 242 986</a></p>
+          </div>
+          <div class="info-card">
+            <h3>📍 Location</h3>
+            <p>Utawala, Nairobi, Kenya</p>
+          </div>
+          <div class="info-card">
+            <h3>🕐 Working Hours</h3>
+            <p>
+              Monday - Friday: 8:00 AM - 6:00 PM<br />Saturday: 9:00 AM - 4:00
+              PM<br />Sunday: Closed
+            </p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <h3>Send us a Message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Required</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option value="engine-repair">Engine Repair</option>
+                <option value="brake-service">Brake Service</option>
+                <option value="tire-service">Tire Service</option>
+                <option value="oil-change">Oil Change</option>
+                <option value="battery-service">Battery Service</option>
+                <option value="electrical">Electrical Repair</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section on Contact Page -->
+    <section class="services-booking">
+      <h2>Services You Can Book</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <img
+            src="images/pexels-introspectivedsgn-13010580.jpg"
+            alt="Engine Repair"
+          />
+          <h3>Engine Repair</h3>
+          <p>
+            Complete engine diagnostics and professional repair services. We
+            handle everything from minor tune-ups to major overhauls.
+          </p>
+          <span class="price">Starting from KES 5,000</span>
+        </div>
+        <div class="service-card">
+          <img src="images/pexels-ron-lach-9518257.jpg" alt="Brake Service" />
+          <h3>Brake Service</h3>
+          <p>
+            Brake inspection, pad replacement, rotor servicing, and hydraulic
+            system checks for your safety.
+          </p>
+          <span class="price">Starting from KES 3,000</span>
+        </div>
+        <div class="service-card">
+          <img
+            src="images/pexels-uk-car-glass-222332278-11950154.jpg"
+            alt="Tire Service"
+          />
+          <h3>Tire Service</h3>
+          <p>
+            Tire replacement, alignment, balancing, and puncture repairs. We use
+            quality tires and modern equipment.
+          </p>
+          <span class="price">Starting from KES 2,500</span>
+        </div>
+        <div class="service-card">
+          <img src="images/pexels-cottonbro-4489743.jpg" alt="Oil Change" />
+          <h3>Oil Change</h3>
+          <p>
+            Quick oil changes, filter replacement, and fluid top-ups to keep
+            your engine running smoothly.
+          </p>
+          <span class="price">Starting from KES 1,500</span>
+        </div>
+        <div class="service-card">
+          <img
+            src="images/pexels-usbofphotography-8651900.jpg"
+            alt="Battery Service"
+          />
+          <h3>Battery Service</h3>
+          <p>
+            Battery testing, replacement, and maintenance. We offer quality
+            batteries with warranty.
+          </p>
+          <span class="price">Starting from KES 2,000</span>
+        </div>
+        <div class="service-card">
+          <img
+            src="images/pexels-gustavo-fring-6870307.jpg"
+            alt="Electrical Repair"
+          />
+          <h3>Electrical Repair</h3>
+          <p>
+            Electrical system diagnostics, wiring repairs, alternator service,
+            and starter motor fixes.
+          </p>
+          <span class="price">Starting from KES 3,500</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <h2>Our Location</h2>
+      <p>Visit us at Utawala, Nairobi</p>
+      <div id="map" class="map-container" data-google-maps-api-key=""></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 2-FRIENDS Auto Garage. All rights reserved.</p>
+      <p>Professional Car Repair & Maintenance Services in Utawala, Nairobi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
